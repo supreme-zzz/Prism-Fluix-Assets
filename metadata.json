@@ -1,0 +1,6 @@
+{
+  "name": "Prism",
+  "description": "Central creative asset library and content hub for Glyph and Fluix—browse, preview, organize, import, and apply icon packs, wallpapers, themes, and fonts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
